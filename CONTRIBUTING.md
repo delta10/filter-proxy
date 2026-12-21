@@ -1,41 +1,41 @@
-# Contributing
+# Bijdragen
 
-We – [Delta10 B.V.](https://www.delta10.nl/) and the maintainers of this project – know we can only build together with you. Thus we appreciate your input, enjoy feedback and welcome improvements to this project and are very open to collaboration.
+Wij – [Delta10](https://www.delta10.nl/) en de beheerders van dit project – weten dat we alleen samen kunnen bouwen. We waarderen daarom je input, horen graag je feedback en staan open voor verbeteringen en samenwerking.
 
-By contributing to this project, you accept and agree the the terms and conditions as specified in the [Contributor Licence Agreement](CLA.md).
+Door bij te dragen aan dit project ga je akkoord met de voorwaarden in de [Contributor Licence Agreement](CLA.md).
 
-## Problems, suggestions and questions in Issues
+## Problemen, suggesties en vragen in issues
 
-You don't need to change any of our code or documentation to be a contributor. Please help development by reporting problems, suggesting changes and asking questions. To do this, you can [create a GitLab Issue](https://docs.gitlab.com/ee/user/project/issues/index.html#issues) for this project in the [issues section](https://gitlab.com/delta10/project-template/issues).
+Je hoeft onze code of documentatie niet aan te passen om bij te dragen. Je helpt het project al verder door problemen te melden, verbeteringen voor te stellen of vragen te stellen. Dat kan via een [GitHub-issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue) in de [issuelijst](https://github.com/delta10/filter-proxy/issues) van dit project. Beveiligingslekken meld je niet via een issue, maar volgens [SECURITY.md](SECURITY.md).
 
-## Documentation and code in Merge Requests
+## Documentatie en code in Pull Requests
 
-If you want to add to the documentation or code of one of our projects you should push a branch and make a Merge Request. If you never used GitLab, get up to speed by reading about the [GitLab Flow](https://about.gitlab.com/2014/09/29/gitlab-flow/).
+Wil je de documentatie of code van een van onze projecten uitbreiden? Maak dan een featurebranch aan en open een Pull Request. Ken je GitHub nog niet? Lees dan eerst over de [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow).
 
-### 1. Make your changes
+### 1. Maak je wijzigingen
 
-This project uses the **OneFlow branching model** and workflow. When you've forked this repository, please make sure to create a feature branch following the OneFlow model. Read this [short blogpost](http://endoflineblog.com/oneflow-a-git-branching-model-and-workflow) when you're not yet familiar with OneFlow.
+Dit project werkt met de **GitHub Flow**. Maak je een fork van deze repository, dan maak je een featurebranch vanaf de hoofdbranch. Die branch push je en open je daarna een Pull Request. Na goedkeuring voeg je de wijzigingen toe aan de hoofdbranch.
 
-Add your changes in commits [with a message that explains them](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message). Document choices or decisions you make in the commit message, this will enable everyone to be informed of your choices in the future.
+Leg je wijzigingen vast in commits [met een duidelijke beschrijving](https://robots.thoughtbot.com/5-useful-tips-for-a-better-commit-message). Gebruik voor je commitberichten de [Conventional Commits](https://www.conventionalcommits.org/nl/v1.0.0/)-specificatie, bijvoorbeeld `feat: voeg zoekfunctie toe` of `fix: corrigeer foutmelding bij inloggen`. Je kunt daarbij de tool [Commitizen](https://commitizen-tools.github.io/commitizen/) gebruiken om commitberichten interactief op te stellen. Leg in de hoofdtekst van het commitbericht uit welke keuzes je hebt gemaakt, zodat iedereen die later aan het project werkt die keuzes kan begrijpen.
 
-If you are adding code, make sure you've added and updated the relevant documentation and tests before you submit your Merge Request. Make sure to write tests that show the behaviour of the newly added or changed code.
+Voeg je code toe? Zorg dan dat je de relevante documentatie en tests hebt toegevoegd of bijgewerkt voordat je de Pull Request indient. Schrijf tests die laten zien hoe de nieuwe of gewijzigde code zich gedraagt.
 
-### 2. Merge Request
+### 2. Pull Request
 
-When submitting the Merge Request, please accompany it with a description of the problem you are trying to address and the issue numbers that this Merge Request fixes/addresses.
+Beschrijf bij het indienen van je Pull Request welk probleem je oplost en welke issuenummers de Pull Request oplost of aanpakt.
 
-### 3. Improve
+### 3. Verbeteren
 
-All contributions have to be reviewed by someone.
+Elke bijdrage wordt door iemand beoordeeld.
 
-It could be that your contribution can be merged immediately by a maintainer. However, usually, a new Merge Request needs some improvements before it can be merged. Other contributors (or our automatic testing system) might have feedback. If this is the case the reviewing maintainer will help you improve your documentation and code.
+Een beheerder kan je bijdrage soms meteen toevoegen. Meestal heeft een Pull Request echter nog wat verbetering nodig voordat hij kan worden toegevoegd. Andere bijdragers of ons geautomatiseerde testsysteem kunnen feedback geven. De beoordelende beheerder helpt je dan om je documentatie en code te verbeteren.
 
-If your documentation and code have passed human review and have passed the automated tests, it is merged.
+Zijn je documentatie en code goedgekeurd bij de menselijke beoordeling en geslaagd voor de geautomatiseerde tests, dan wordt de Pull Request toegevoegd.
 
-### 4. Celebrate
+### 4. Toegevoegd
 
-Your ideas, documentation and code have become an integral part of this project.
+Je ideeën, documentatie en code zijn nu een vast onderdeel van dit project.
 
 ---
 
-For more information on how to use and contribute to this project, please read the [`README`](README.md).
+Voor meer informatie over het gebruik van dit project en over hoe je eraan kunt bijdragen, lees je de [`README`](README.md).
