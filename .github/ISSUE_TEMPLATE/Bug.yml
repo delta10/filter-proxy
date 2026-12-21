@@ -1,0 +1,32 @@
+name: Bug melden
+description: Meld een fout of onverwacht gedrag.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Stappen om de bug te reproduceren
+      description: Beschrijf vanaf welk scherm of welke handeling je begint.
+      placeholder: |
+        1. Ga naar …
+        2. Klik op …
+        3. Zie …
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Wat gebeurt er?
+      description: Vermeld een eventuele foutmelding en wie er last van heeft.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Wat verwacht je dat er gebeurt?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Omgeving en extra informatie
+      description: Vermeld indien relevant de omgeving, applicatieversie, browser of apparaat. Voeg eventueel een screenshot of logfragment toe zonder persoonsgegevens of geheimen.

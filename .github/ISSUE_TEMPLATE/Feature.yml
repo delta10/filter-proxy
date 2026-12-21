@@ -1,0 +1,21 @@
+name: Feature aanvragen
+description: Stel nieuwe functionaliteit of een verbetering voor.
+body:
+  - type: textarea
+    id: user_story
+    attributes:
+      label: User story
+      description: Beschrijf voor wie de feature is, wat diegene wil kunnen en waarom.
+      placeholder: |
+        Als [type gebruiker] wil ik [wat ik wil kunnen], zodat [wat het mij oplevert].
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptatiecriteria
+      description: Beschrijf concreet welk gedrag je moet kunnen testen om de feature te accepteren.
+      placeholder: |
+        - [ ] Gegeven [situatie], wanneer [handeling], dan [verwacht resultaat].
+    validations:
+      required: true
